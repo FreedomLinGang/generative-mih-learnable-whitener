@@ -1,0 +1,12 @@
+torch>=2.1
+torchvision
+numpy
+scipy
+scikit-image
+Pillow
+tqdm
+diffusers
+accelerate
+omegaconf
+einops
+matplotlib

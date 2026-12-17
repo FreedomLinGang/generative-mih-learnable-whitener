@@ -1,0 +1,8 @@
+numpy>=1.23
+Pillow>=9.0
+
+# optional: real VAE path (run_scheme_c_real_vae.py)
+# torch
+# diffusers>=0.27
+# accelerate
+# safetensors
